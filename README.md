@@ -13,6 +13,9 @@ The project follows the complete machine learning workflow:
 ---
 
 ## 📊 Dataset
+You can download the dataset from Kaggle:  
+[Student Performance — Multiple Linear Regression Dataset](https://www.kaggle.com/datasets/nikhil7280/student-performance-multiple-linear-regression?resource=download)  
+
 The dataset includes the following features:
 
 - **Hours Studied** (numeric)  
